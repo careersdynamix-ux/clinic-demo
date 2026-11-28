@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aurelle-demo.dynamixnetworks.example/sitemap.xml

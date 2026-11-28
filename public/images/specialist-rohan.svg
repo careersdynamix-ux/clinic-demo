@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 740" fill="none">
+  <rect width="600" height="740" fill="#EDEFE8"/>
+  <rect x="36" y="36" width="528" height="668" rx="16" fill="#E6DED1" fill-opacity="0.55"/>
+  <circle cx="460" cy="140" r="90" fill="#71816C" fill-opacity="0.12"/>
+  <circle cx="135" cy="560" r="110" fill="#C7AE87" fill-opacity="0.16"/>
+  <!-- Architectural arch backdrop -->
+  <path d="M130 680V310C130 216.112 206.112 140 300 140C393.888 140 470 216.112 470 310V680H130Z" fill="#F7F6F1" stroke="#71816C" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Minimalist editorial portrait illustration -->
+  <path d="M168 680C176 545 224 478 300 478C376 478 424 545 432 680H168Z" fill="#26372E"/>
+  <path d="M254 480L300 546L346 480" fill="#F7F6F1"/>
+  <path d="M276 426H324V486C324 499.255 313.255 510 300 510C286.745 510 276 499.255 276 486V426Z" fill="#D9C3AE"/>
+  <ellipse cx="300" cy="356" rx="58" ry="72" fill="#E2CEBA"/>
+  <path d="M242 346C242 296 268 272 302 272C338 272 360 300 358 346C351 322 332 310 300 312C270 314 250 326 242 346Z" fill="#27312C"/>
+  <path d="M274 356C278 353 284 353 288 356" stroke="#27312C" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M312 356C316 353 322 353 326 356" stroke="#27312C" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M286 392C295 398 305 398 314 392" stroke="#8C6D58" stroke-width="2" stroke-linecap="round"/>
+  <!-- Subtle label badge -->
+  <rect x="196" y="612" width="208" height="36" rx="18" fill="#F7F6F1" fill-opacity="0.92"/>
+  <text x="300" y="635" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2.2" fill="#26372E">DEMO ILLUSTRATION</text>
+</svg>
